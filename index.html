@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qual Personagem Você Seria?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="particles"></div>
+
+<section id="home" class="screen active">
+    <div class="card">
+        <h1>⚔️ Qual Personagem Você Seria?</h1>
+        <p>Descubra qual herói lendário vive dentro de você.</p>
+        <button id="startBtn">Começar Jornada</button>
+    </div>
+</section>
+
+<section id="quiz" class="screen">
+    <div class="card">
+        <h2 id="question"></h2>
+        <div id="answers"></div>
+    </div>
+</section>
+
+<section id="result" class="screen">
+    <div class="card result-card">
+
+        <div id="avatar"></div>
+
+        <h2 id="charName"></h2>
+        <h3 id="charClass"></h3>
+
+        <div class="power-container">
+            <span>Nível de Poder</span>
+            <div class="power-bar">
+                <div id="powerFill"></div>
+            </div>
+            <span id="powerValue"></span>
+        </div>
+
+        <p><strong>Raridade:</strong> <span id="rarity"></span></p>
+
+        <h4>Personalidade</h4>
+        <p id="personality"></p>
+
+        <h4>História</h4>
+        <p id="story"></p>
+
+        <h4>Habilidades</h4>
+        <ul id="skills"></ul>
+
+        <h4>Arma Principal</h4>
+        <p id="weapon"></p>
+
+        <h4>Reino de Origem</h4>
+        <p id="kingdom"></p>
+
+        <blockquote id="quote"></blockquote>
+
+        <div id="achievement"></div>
+
+        <button onclick="location.reload()">Gerar Novo Personagem</button>
+    </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
